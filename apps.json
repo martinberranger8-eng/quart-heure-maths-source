@@ -23,6 +23,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "12",
+          "date": "2026-12-10T21:05:00Z",
+          "localizedDescription": "Icône hivernale par défaut, choix entre hivernale et classique. Les chapitres suivent ta progression comme sur le site : statut, pourcentage, exercices réussis et notions terminées. Personnalise les couleurs, les fonds et le thème. Le catalogue se met à jour automatiquement et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.11-beta/QuartHeureMaths-0.1.11.ipa",
+          "size": 17424679
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "11",
           "date": "2026-12-10T20:07:00Z",
@@ -116,11 +124,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.10",
-      "versionDate": "2026-12-10T20:07:00Z",
-      "versionDescription": "Personnalise l’apparence : six couleurs, quatre fonds d’écrans, icône classique ou saisonnière hivernale, options d’affichage. Le catalogue se met à jour automatiquement, sans nouvelle version de l’app, et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.10-beta/QuartHeureMaths-0.1.10.ipa",
-      "size": 13392373,
+      "version": "0.1.11",
+      "versionDate": "2026-12-10T21:05:00Z",
+      "versionDescription": "Icône hivernale par défaut, choix entre hivernale et classique. Les chapitres suivent ta progression comme sur le site : statut, pourcentage, exercices réussis et notions terminées. Personnalise les couleurs, les fonds et le thème. Le catalogue se met à jour automatiquement et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.11-beta/QuartHeureMaths-0.1.11.ipa",
+      "size": 17424679,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
