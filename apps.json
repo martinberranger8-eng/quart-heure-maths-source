@@ -23,6 +23,14 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "11",
+          "date": "2026-12-10T20:07:00Z",
+          "localizedDescription": "Personnalise l’apparence : six couleurs, quatre fonds d’écrans, icône classique ou saisonnière hivernale, options d’affichage. Le catalogue se met à jour automatiquement, sans nouvelle version de l’app, et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.10-beta/QuartHeureMaths-0.1.10.ipa",
+          "size": 13392373
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "9",
           "date": "2026-11-29T00:00:00Z",
@@ -108,11 +116,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.8",
-      "versionDate": "2026-11-29T00:00:00Z",
-      "versionDescription": "Ajoute tes chapitres favoris et retrouve-les dans Mon espace. Les mentions légales et les informations sur les données personnelles ont été actualisées. Cette bêta reste incomplète et n’a pas été testée sur appareil réel ; l’IPA nécessite une signature.",
-      "downloadURL": "https://www.dropbox.com/scl/fi/bf4fjkb3ozdyew22huv0v/QuartHeureMaths-0.1.8-beta.ipa?rlkey=iyax328qyfb4axlsfqntn256r&dl=1",
-      "size": 14135926,
+      "version": "0.1.10",
+      "versionDate": "2026-12-10T20:07:00Z",
+      "versionDescription": "Personnalise l’apparence : six couleurs, quatre fonds d’écrans, icône classique ou saisonnière hivernale, options d’affichage. Le catalogue se met à jour automatiquement, sans nouvelle version de l’app, et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.10-beta/QuartHeureMaths-0.1.10.ipa",
+      "size": 13392373,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
