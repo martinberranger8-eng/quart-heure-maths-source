@@ -1,0 +1,121 @@
+{
+  "name": "Le Quart d’Heure Maths",
+  "identifier": "fr.lequartheuremaths.source",
+  "subtitle": "Ressources et exercices de mathématiques",
+  "description": "Source officielle de l’application Le Quart d’Heure Maths.",
+  "website": "https://lequartheuremaths.fr/",
+  "tintColor": "#4338CA",
+  "iconURL": "https://raw.githubusercontent.com/martinberranger8-eng/quart-heure-maths-source/main/assets/icon.png",
+  "featuredApps": [
+    "fr.lequartheuremaths.app"
+  ],
+  "apps": [
+    {
+      "name": "Le Quart d’Heure Maths (bêta)",
+      "bundleIdentifier": "fr.lequartheuremaths.app",
+      "developerName": "Martin Berranger",
+      "subtitle": "Vidéos et exercices de maths",
+      "localizedDescription": "Retrouve les ressources de mathématiques du Quart d’Heure Maths, de la 6e à la Terminale : chapitres, vidéos et exercices interactifs. Garde tes chapitres favoris et suis tes progrès sur ton appareil. Les vidéos nécessitent Internet. Certains contenus ne sont pas encore disponibles ; la connexion au compte et la synchronisation avec le site ne sont pas proposées. Cette version bêta est incomplète, non testée sur appareil réel et son IPA nécessite une signature pour être installée.",
+      "iconURL": "https://raw.githubusercontent.com/martinberranger8-eng/quart-heure-maths-source/main/assets/icon.png",
+      "tintColor": "#4338CA",
+      "category": "education",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Ajoute tes chapitres favoris et retrouve-les dans Mon espace. Les mentions légales et les informations sur les données personnelles ont été actualisées. Cette bêta reste incomplète et n’a pas été testée sur appareil réel ; l’IPA nécessite une signature.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/bf4fjkb3ozdyew22huv0v/QuartHeureMaths-0.1.8-beta.ipa?rlkey=iyax328qyfb4axlsfqntn256r&dl=1",
+          "size": 14135926,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Correction des thèmes clair, sombre et automatique dans tous les onglets.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/roirym68v9gqx17gj67yz/QuartHeureMaths-0.1.7-beta.ipa?rlkey=stsq5etela1p6t4eiw3zid25q&dl=1",
+          "size": 14120855,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Barre d’onglets native, Mon espace, réglages simplifiés et informations légales.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/z0xj3yuy8dbidxiyp5cvj/QuartHeureMaths-0.1.6-beta.ipa?rlkey=50lf32ivfn903irphmwz8i8lx&dl=1",
+          "size": 14115636,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Amélioration des écrans de cours, exercices et progression.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/jsjfkjn5phizdq0mos9lq/QuartHeureMaths-0.1.5-beta.ipa?rlkey=dyzwtjrckwno51razlxvf1pu5&dl=1",
+          "size": 14092551,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Nouveaux écrans pour les niveaux, chapitres et exercices.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/6ry2wjwjzqexy01djadqr/QuartHeureMaths-0.1.4-beta.ipa?rlkey=vovkiibfxc8nw10rme7b5yb3p&dl=1",
+          "size": 14018662,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Recherche, réglages d’apparence et accueil aux couleurs du site.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/yduy9hqzt1hfmdywz6exx/QuartHeureMaths-0.1.3-beta.ipa?rlkey=7n1u16s51994ni6niy3j3lanp&dl=1",
+          "size": 13904590,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Améliorations de l’affichage et des exercices.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/4rvknm9exhpwa3vmn2n78/QuartHeureMaths-0.1.2-beta.ipa?rlkey=8wmd1p2rm9fhqqaa0yc3oa87a&dl=1",
+          "size": 13855656,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Améliorations de l’interface et de la progression.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/mzqrm7wndpm4bgik0xihh/QuartHeureMaths-0.1.1-beta.ipa?rlkey=ctazkbrb7mma6gtr784p38om9&dl=1",
+          "size": 13852953,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29T00:00:00Z",
+          "localizedDescription": "Première version de découverte.",
+          "downloadURL": "https://www.dropbox.com/scl/fi/c40z115u59mdguia7husd/QuartHeureMaths-beta.ipa?rlkey=vdhvn1ksm2rer3hrjka1l8aji&dl=1",
+          "size": 13832862,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.8",
+      "versionDate": "2026-11-29T00:00:00Z",
+      "versionDescription": "Ajoute tes chapitres favoris et retrouve-les dans Mon espace. Les mentions légales et les informations sur les données personnelles ont été actualisées. Cette bêta reste incomplète et n’a pas été testée sur appareil réel ; l’IPA nécessite une signature.",
+      "downloadURL": "https://www.dropbox.com/scl/fi/bf4fjkb3ozdyew22huv0v/QuartHeureMaths-0.1.8-beta.ipa?rlkey=iyax328qyfb4axlsfqntn256r&dl=1",
+      "size": 14135926,
+      "beta": true,
+      "website": "https://lequartheuremaths.fr/"
+    }
+  ],
+  "news": []
+}
