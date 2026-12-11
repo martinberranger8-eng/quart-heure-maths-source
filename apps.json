@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.13",
+          "buildVersion": "14",
+          "date": "2026-12-11T13:40:00Z",
+          "localizedDescription": "Les vidéos suivent exactement le site : toujours affichées dans la notion, nombre de vidéos indiqué pour chaque notion dans le chapitre, message « La vidéo de cette notion arrive bientôt » comme sur le site, et tous les formats de liens vidéo reconnus (114 vidéos). Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.13-beta/QuartHeureMaths-0.1.13.ipa",
+          "size": 17490677,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-10T23:10:00Z",
@@ -133,11 +142,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.12",
-      "versionDate": "2026-12-10T23:10:00Z",
-      "versionDescription": "Tout le contenu du site est désormais disponible : exercices à nombres aléatoires, formules mathématiques rendues comme sur le site, nouveaux types d'exercices (expression, factoriser, trouve l'erreur) et consultation des contenus graphiques. Les vidéos passent dans la page de la notion, au-dessus des exercices. Le contenu suit automatiquement le site. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.12-beta/QuartHeureMaths-0.1.12.ipa",
-      "size": 17487433,
+      "version": "0.1.13",
+      "versionDate": "2026-12-11T13:40:00Z",
+      "versionDescription": "Les vidéos suivent exactement le site : toujours affichées dans la notion, nombre de vidéos indiqué pour chaque notion dans le chapitre, message « La vidéo de cette notion arrive bientôt » comme sur le site, et tous les formats de liens vidéo reconnus (114 vidéos). Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.13-beta/QuartHeureMaths-0.1.13.ipa",
+      "size": 17490677,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
