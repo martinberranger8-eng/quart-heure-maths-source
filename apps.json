@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.19",
+          "buildVersion": "21",
+          "date": "2026-12-12T15:50:00Z",
+          "localizedDescription": "30 couleurs d'app (16 nouvelles : Cyan, Ciel, Marine, Lavande, Lilas, Fuchsia, Corail, Guimauve, Carmin, Or, Mandarine, Chocolat, Lime, Printemps, Sauge, Aubergine) et 16 couleurs de fond (Fraise, Citron, Kiwi, Turquoise, Nuit étoilée, Cacao, Argent, Braise) : 144 fonds possibles avec les 9 motifs. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.19-beta/QuartHeureMaths-0.1.19.ipa",
+          "size": 17884776,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.18",
           "buildVersion": "20",
           "date": "2026-12-12T15:15:00Z",
@@ -187,11 +196,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.18",
-      "versionDate": "2026-12-12T15:15:00Z",
-      "versionDescription": "Le fond se compose en deux étapes : choisis le motif (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles, Dégradé, Uni) puis la couleur en dessous (Neige, Violette, Océan, Rosée, Menthe, Pêche, Lavande, Sable) — les aperçus se redessinent en direct. Ajoute le retour tactile à la réussite, les vidéos vues dans Mon espace, « Ouvrir dans YouTube » et le partage de l'app. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.18-beta/QuartHeureMaths-0.1.18.ipa",
-      "size": 17883654,
+      "version": "0.1.19",
+      "versionDate": "2026-12-12T15:50:00Z",
+      "versionDescription": "30 couleurs d'app (16 nouvelles : Cyan, Ciel, Marine, Lavande, Lilas, Fuchsia, Corail, Guimauve, Carmin, Or, Mandarine, Chocolat, Lime, Printemps, Sauge, Aubergine) et 16 couleurs de fond (Fraise, Citron, Kiwi, Turquoise, Nuit étoilée, Cacao, Argent, Braise) : 144 fonds possibles avec les 9 motifs. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.19-beta/QuartHeureMaths-0.1.19.ipa",
+      "size": 17884776,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
