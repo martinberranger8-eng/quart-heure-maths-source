@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "16",
+          "date": "2026-12-12T12:40:00Z",
+          "localizedDescription": "La croix du bandeau « Quoi de neuf ? » masque l'annonce, et les compteurs d'exercices sont exactement ceux du site (page de niveau et cartes des notions) : fichiers « Remédiation » et exercices du cours pas à pas exclus, notions « Automatismes » comptées à part. Les notions affichent les paliers du site : 📖 cours pas à pas, 🌱 je démarre, 🏃 je progresse, 🏆 je vais plus loin, 🛠 renforcement. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.15-beta/QuartHeureMaths-0.1.15.ipa",
+          "size": 17554379,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "15",
           "date": "2026-12-12T12:00:00Z",
@@ -151,11 +160,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.14",
-      "versionDate": "2026-12-12T12:00:00Z",
-      "versionDescription": "Tout le site dans l'app : bandeau « Quoi de neuf ? » comme sur le site, documents de chaque chapitre, liens MathALÉA des notions, vidéos marquées « Visionnée », paliers 🌱 🏃 🏆, et une couleur par domaine du site sur les chapitres. Le contenu est revérifié à chaque retour dans l'app et la synchronisation passe toutes les 15 minutes. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.14-beta/QuartHeureMaths-0.1.14.ipa",
-      "size": 17548495,
+      "version": "0.1.15",
+      "versionDate": "2026-12-12T12:40:00Z",
+      "versionDescription": "La croix du bandeau « Quoi de neuf ? » masque l'annonce, et les compteurs d'exercices sont exactement ceux du site (page de niveau et cartes des notions) : fichiers « Remédiation » et exercices du cours pas à pas exclus, notions « Automatismes » comptées à part. Les notions affichent les paliers du site : 📖 cours pas à pas, 🌱 je démarre, 🏃 je progresse, 🏆 je vais plus loin, 🛠 renforcement. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.15-beta/QuartHeureMaths-0.1.15.ipa",
+      "size": 17554379,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
