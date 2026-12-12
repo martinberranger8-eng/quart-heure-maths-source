@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.22",
+          "buildVersion": "24",
+          "date": "2026-12-12T17:15:00Z",
+          "localizedDescription": "Mon espace montre ta semaine (une pastille par jour) et ta progression par domaine avec les couleurs du site. Une pluie de confettis célèbre chaque notion terminée. Bouton « Revenir au début » dans les longues pages. Deux nouveaux fonds : Treillis et Vague (11 motifs × 16 couleurs). Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.22-beta/QuartHeureMaths-0.1.22.ipa",
+          "size": 17992125,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.21",
           "buildVersion": "23",
           "date": "2026-12-12T17:05:00Z",
@@ -214,11 +223,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.21",
-      "versionDate": "2026-12-12T17:05:00Z",
-      "versionDescription": "Bouton « Surprise-moi » sur l'accueil (une notion au hasard), marathon du chapitre (10 exercices mélangés avec ton score), % de réussite sur chaque niveau, « Mes vidéos vues » dans Mon espace et « Écrire un retour » dans les réglages. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.21-beta/QuartHeureMaths-0.1.21.ipa",
-      "size": 17947676,
+      "version": "0.1.22",
+      "versionDate": "2026-12-12T17:15:00Z",
+      "versionDescription": "Mon espace montre ta semaine (une pastille par jour) et ta progression par domaine avec les couleurs du site. Une pluie de confettis célèbre chaque notion terminée. Bouton « Revenir au début » dans les longues pages. Deux nouveaux fonds : Treillis et Vague (11 motifs × 16 couleurs). Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.22-beta/QuartHeureMaths-0.1.22.ipa",
+      "size": 17992125,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
