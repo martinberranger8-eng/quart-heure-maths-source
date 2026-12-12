@@ -27,7 +27,7 @@
           "version": "0.1.24",
           "buildVersion": "26",
           "date": "2026-12-12T19:45:00Z",
-          "localizedDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.24-beta/QuartHeureMaths-0.1.24.ipa",
           "size": 18001115,
           "minOSVersion": "16.0"
@@ -36,7 +36,7 @@
           "version": "0.1.23",
           "buildVersion": "25",
           "date": "2026-12-12T18:30:00Z",
-          "localizedDescription": "La carte « Surprend-moi » s'installe dans chaque page de niveau : elle tire une notion au hasard dans ce niveau uniquement. Orthographe corrigée. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "La carte « Surprend-moi » s'installe dans chaque page de niveau : elle tire une notion au hasard dans ce niveau uniquement. Orthographe corrigée.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.23-beta/QuartHeureMaths-0.1.23.ipa",
           "size": 17996040,
           "minOSVersion": "16.0"
@@ -45,7 +45,7 @@
           "version": "0.1.22",
           "buildVersion": "24",
           "date": "2026-12-12T17:15:00Z",
-          "localizedDescription": "Mon espace montre ta semaine (une pastille par jour) et ta progression par domaine avec les couleurs du site. Une pluie de confettis célèbre chaque notion terminée. Bouton « Revenir au début » dans les longues pages. Deux nouveaux fonds : Treillis et Vague (11 motifs × 16 couleurs). Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Mon espace montre ta semaine (une pastille par jour) et ta progression par domaine avec les couleurs du site. Une pluie de confettis célèbre chaque notion terminée. Bouton « Revenir au début » dans les longues pages. Deux nouveaux fonds : Treillis et Vague (11 motifs × 16 couleurs).",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.22-beta/QuartHeureMaths-0.1.22.ipa",
           "size": 17992125,
           "minOSVersion": "16.0"
@@ -54,7 +54,7 @@
           "version": "0.1.21",
           "buildVersion": "23",
           "date": "2026-12-12T17:05:00Z",
-          "localizedDescription": "Bouton « Surprise-moi » sur l'accueil (une notion au hasard), marathon du chapitre (10 exercices mélangés avec ton score), % de réussite sur chaque niveau, « Mes vidéos vues » dans Mon espace et « Écrire un retour » dans les réglages. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Bouton « Surprise-moi » sur l'accueil (une notion au hasard), marathon du chapitre (10 exercices mélangés avec ton score), % de réussite sur chaque niveau, « Mes vidéos vues » dans Mon espace et « Écrire un retour » dans les réglages.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.21-beta/QuartHeureMaths-0.1.21.ipa",
           "size": 17947676,
           "minOSVersion": "16.0"
@@ -63,7 +63,7 @@
           "version": "0.1.20",
           "buildVersion": "22",
           "date": "2026-12-12T16:25:00Z",
-          "localizedDescription": "Mon espace liste les exercices « à revoir » (déjà essayés sans succès) et suit ta série de jours 🔥. En bas de chaque chapitre : boutons précédent/suivant. L'accueil te dit bonjour selon l'heure et se recharge en tirant vers le bas. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Mon espace liste les exercices « à revoir » (déjà essayés sans succès) et suit ta série de jours 🔥. En bas de chaque chapitre : boutons précédent/suivant. L'accueil te dit bonjour selon l'heure et se recharge en tirant vers le bas.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.20-beta/QuartHeureMaths-0.1.20.ipa",
           "size": 17912936,
           "minOSVersion": "16.0"
@@ -72,7 +72,7 @@
           "version": "0.1.19",
           "buildVersion": "21",
           "date": "2026-12-12T15:50:00Z",
-          "localizedDescription": "30 couleurs d'app (16 nouvelles : Cyan, Ciel, Marine, Lavande, Lilas, Fuchsia, Corail, Guimauve, Carmin, Or, Mandarine, Chocolat, Lime, Printemps, Sauge, Aubergine) et 16 couleurs de fond (Fraise, Citron, Kiwi, Turquoise, Nuit étoilée, Cacao, Argent, Braise) : 144 fonds possibles avec les 9 motifs. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "30 couleurs d'app (16 nouvelles : Cyan, Ciel, Marine, Lavande, Lilas, Fuchsia, Corail, Guimauve, Carmin, Or, Mandarine, Chocolat, Lime, Printemps, Sauge, Aubergine) et 16 couleurs de fond (Fraise, Citron, Kiwi, Turquoise, Nuit étoilée, Cacao, Argent, Braise) : 144 fonds possibles avec les 9 motifs.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.19-beta/QuartHeureMaths-0.1.19.ipa",
           "size": 17884776,
           "minOSVersion": "16.0"
@@ -81,7 +81,7 @@
           "version": "0.1.18",
           "buildVersion": "20",
           "date": "2026-12-12T15:15:00Z",
-          "localizedDescription": "Le fond se compose en deux étapes : choisis le motif (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles, Dégradé, Uni) puis la couleur en dessous (Neige, Violette, Océan, Rosée, Menthe, Pêche, Lavande, Sable) — les aperçus se redessinent en direct. Ajoute le retour tactile à la réussite, les vidéos vues dans Mon espace, « Ouvrir dans YouTube » et le partage de l'app. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Le fond se compose en deux étapes : choisis le motif (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles, Dégradé, Uni) puis la couleur en dessous (Neige, Violette, Océan, Rosée, Menthe, Pêche, Lavande, Sable) — les aperçus se redessinent en direct. Ajoute le retour tactile à la réussite, les vidéos vues dans Mon espace, « Ouvrir dans YouTube » et le partage de l'app.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.18-beta/QuartHeureMaths-0.1.18.ipa",
           "size": 17883654,
           "minOSVersion": "16.0"
@@ -90,7 +90,7 @@
           "version": "0.1.17",
           "buildVersion": "19",
           "date": "2026-12-12T14:45:00Z",
-          "localizedDescription": "Personnalise tout : 14 couleurs d'app (Émeraude, Ambre, Cerise, Prune, Bleu roi…), 13 fonds d'écran dont 7 à motifs dessinés avec la couleur choisie (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles), taille du texte réglable sur toute l'app, et des cartes aux coins arrondis ou nets, avec ou sans ombres. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Personnalise tout : 14 couleurs d'app (Émeraude, Ambre, Cerise, Prune, Bleu roi…), 13 fonds d'écran dont 7 à motifs dessinés avec la couleur choisie (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles), taille du texte réglable sur toute l'app, et des cartes aux coins arrondis ou nets, avec ou sans ombres.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.17-beta/QuartHeureMaths-0.1.17.ipa",
           "size": 17863417,
           "minOSVersion": "16.0"
@@ -99,7 +99,7 @@
           "version": "0.1.16",
           "buildVersion": "18",
           "date": "2026-12-12T14:10:00Z",
-          "localizedDescription": "Les automatismes et les questions flash arrivent dans l'app : carte « Questions flash du chapitre » avec une série de 5 questions mélangées à chaque fois, bandeau « Mes automatismes » sur chaque niveau avec les colonnes ✅ 🚀 🎯 du site, séries de 5 questions à nombres changeants, cours retrouvé par sa Réf même d'un niveau précédent, et recherche d'automatisme. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Les automatismes et les questions flash arrivent dans l'app : carte « Questions flash du chapitre » avec une série de 5 questions mélangées à chaque fois, bandeau « Mes automatismes » sur chaque niveau avec les colonnes ✅ 🚀 🎯 du site, séries de 5 questions à nombres changeants, cours retrouvé par sa Réf même d'un niveau précédent, et recherche d'automatisme.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.16-beta/QuartHeureMaths-0.1.16.ipa",
           "size": 17838183,
           "minOSVersion": "16.0"
@@ -108,7 +108,7 @@
           "version": "0.1.15",
           "buildVersion": "17",
           "date": "2026-12-12T13:10:00Z",
-          "localizedDescription": "La croix du bandeau « Quoi de neuf ? » masque l'annonce, et les compteurs d'exercices sont exactement ceux du site (page de niveau et cartes des notions) : fichiers « Remédiation » et exercices du cours pas à pas exclus, notions « Automatismes » comptées à part. Les notions affichent les paliers du site : 📖 cours pas à pas, 🌱 je démarre, 🏃 je progresse, 🏆 je vais plus loin, 🛠 renforcement. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "La croix du bandeau « Quoi de neuf ? » masque l'annonce, et les compteurs d'exercices sont exactement ceux du site (page de niveau et cartes des notions) : fichiers « Remédiation » et exercices du cours pas à pas exclus, notions « Automatismes » comptées à part. Les notions affichent les paliers du site : 📖 cours pas à pas, 🌱 je démarre, 🏃 je progresse, 🏆 je vais plus loin, 🛠 renforcement.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.15-beta/QuartHeureMaths-0.1.15.ipa",
           "size": 17704307,
           "minOSVersion": "16.0"
@@ -117,7 +117,7 @@
           "version": "0.1.14",
           "buildVersion": "15",
           "date": "2026-12-12T12:00:00Z",
-          "localizedDescription": "Tout le site dans l'app : bandeau « Quoi de neuf ? » comme sur le site, documents de chaque chapitre, liens MathALÉA des notions, vidéos marquées « Visionnée », paliers 🌱 🏃 🏆, et une couleur par domaine du site sur les chapitres. Le contenu est revérifié à chaque retour dans l'app et la synchronisation passe toutes les 15 minutes. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Tout le site dans l'app : bandeau « Quoi de neuf ? » comme sur le site, documents de chaque chapitre, liens MathALÉA des notions, vidéos marquées « Visionnée », paliers 🌱 🏃 🏆, et une couleur par domaine du site sur les chapitres. Le contenu est revérifié à chaque retour dans l'app et la synchronisation passe toutes les 15 minutes.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.14-beta/QuartHeureMaths-0.1.14.ipa",
           "size": 17548495,
           "minOSVersion": "16.0"
@@ -126,7 +126,7 @@
           "version": "0.1.13",
           "buildVersion": "14",
           "date": "2026-12-11T13:40:00Z",
-          "localizedDescription": "Les vidéos suivent exactement le site : toujours affichées dans la notion, nombre de vidéos indiqué pour chaque notion dans le chapitre, message « La vidéo de cette notion arrive bientôt » comme sur le site, et tous les formats de liens vidéo reconnus (114 vidéos). Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Les vidéos suivent exactement le site : toujours affichées dans la notion, nombre de vidéos indiqué pour chaque notion dans le chapitre, message « La vidéo de cette notion arrive bientôt » comme sur le site, et tous les formats de liens vidéo reconnus (114 vidéos).",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.13-beta/QuartHeureMaths-0.1.13.ipa",
           "size": 17490677,
           "minOSVersion": "16.0"
@@ -135,7 +135,7 @@
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-10T23:10:00Z",
-          "localizedDescription": "Tout le contenu du site est désormais disponible : exercices à nombres aléatoires, formules mathématiques rendues comme sur le site, nouveaux types d'exercices (expression, factoriser, trouve l'erreur) et consultation des contenus graphiques. Les vidéos passent dans la page de la notion, au-dessus des exercices. Le contenu suit automatiquement le site. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Tout le contenu du site est désormais disponible : exercices à nombres aléatoires, formules mathématiques rendues comme sur le site, nouveaux types d'exercices (expression, factoriser, trouve l'erreur) et consultation des contenus graphiques. Les vidéos passent dans la page de la notion, au-dessus des exercices. Le contenu suit automatiquement le site.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.12-beta/QuartHeureMaths-0.1.12.ipa",
           "size": 17487433,
           "minOSVersion": "16.0"
@@ -144,7 +144,7 @@
           "version": "0.1.11",
           "buildVersion": "12",
           "date": "2026-12-10T21:05:00Z",
-          "localizedDescription": "Icône hivernale par défaut, choix entre hivernale et classique. Les chapitres suivent ta progression comme sur le site : statut, pourcentage, exercices réussis et notions terminées. Personnalise les couleurs, les fonds et le thème. Le catalogue se met à jour automatiquement et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Icône hivernale par défaut, choix entre hivernale et classique. Les chapitres suivent ta progression comme sur le site : statut, pourcentage, exercices réussis et notions terminées. Personnalise les couleurs, les fonds et le thème. Le catalogue se met à jour automatiquement et l’app reste utilisable hors ligne.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.11-beta/QuartHeureMaths-0.1.11.ipa",
           "size": 17424679
         },
@@ -152,7 +152,7 @@
           "version": "0.1.10",
           "buildVersion": "11",
           "date": "2026-12-10T20:07:00Z",
-          "localizedDescription": "Personnalise l’apparence : six couleurs, quatre fonds d’écrans, icône classique ou saisonnière hivernale, options d’affichage. Le catalogue se met à jour automatiquement, sans nouvelle version de l’app, et l’app reste utilisable hors ligne. Bêta non signée, non testée sur appareil réel.",
+          "localizedDescription": "Personnalise l’apparence : six couleurs, quatre fonds d’écrans, icône classique ou saisonnière hivernale, options d’affichage. Le catalogue se met à jour automatiquement, sans nouvelle version de l’app, et l’app reste utilisable hors ligne.",
           "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.10-beta/QuartHeureMaths-0.1.10.ipa",
           "size": 13392373
         },
@@ -160,7 +160,7 @@
           "version": "0.1.8",
           "buildVersion": "9",
           "date": "2026-11-29T00:00:00Z",
-          "localizedDescription": "Ajoute tes chapitres favoris et retrouve-les dans Mon espace. Les mentions légales et les informations sur les données personnelles ont été actualisées. Cette bêta reste incomplète et n’a pas été testée sur appareil réel ; l’IPA nécessite une signature.",
+          "localizedDescription": "Ajoute tes chapitres favoris et retrouve-les dans Mon espace. Les mentions légales et les informations sur les données personnelles ont été actualisées.",
           "downloadURL": "https://www.dropbox.com/scl/fi/bf4fjkb3ozdyew22huv0v/QuartHeureMaths-0.1.8-beta.ipa?rlkey=iyax328qyfb4axlsfqntn256r&dl=1",
           "size": 14135926,
           "minOSVersion": "16.0"
@@ -244,7 +244,7 @@
       },
       "version": "0.1.24",
       "versionDate": "2026-12-12T19:45:00Z",
-      "versionDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté. Bêta non signée, non testée sur appareil réel.",
+      "versionDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté.",
       "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.24-beta/QuartHeureMaths-0.1.24.ipa",
       "size": 18001115,
       "beta": true,
