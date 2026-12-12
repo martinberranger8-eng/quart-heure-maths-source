@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.39",
+          "buildVersion": "41",
+          "date": "2026-12-13T11:00:00Z",
+          "localizedDescription": "Barre de scroll masquée partout, et les bugs trouvés par l'audit externe corrigés : factorisation, refaire avec d'autres nombres, compteurs, confettis, clavier du défi, correction repliable, à revoir filtré.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.39-beta/QuartHeureMaths-0.1.39.ipa",
+          "size": 18178141,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.38",
           "buildVersion": "40",
           "date": "2026-12-13T08:40:00Z",
@@ -359,11 +368,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.38",
-      "versionDate": "2026-12-13T08:40:00Z",
-      "versionDescription": "Un défi différent tous les jours, garanti — et toujours aussi corsé pour ton niveau. Tous les exercices sont décodés en arrière-plan dès le lancement : navigation fluide partout.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.38-beta/QuartHeureMaths-0.1.38.ipa",
-      "size": 18146256,
+      "version": "0.1.39",
+      "versionDate": "2026-12-13T11:00:00Z",
+      "versionDescription": "Barre de scroll masquée partout, et les bugs trouvés par l'audit externe corrigés : factorisation, refaire avec d'autres nombres, compteurs, confettis, clavier du défi, correction repliable, à revoir filtré.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.39-beta/QuartHeureMaths-0.1.39.ipa",
+      "size": 18178141,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
