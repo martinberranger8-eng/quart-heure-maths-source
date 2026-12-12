@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "20",
+          "date": "2026-12-12T15:15:00Z",
+          "localizedDescription": "Le fond se compose en deux étapes : choisis le motif (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles, Dégradé, Uni) puis la couleur en dessous (Neige, Violette, Océan, Rosée, Menthe, Pêche, Lavande, Sable) — les aperçus se redessinent en direct. Ajoute le retour tactile à la réussite, les vidéos vues dans Mon espace, « Ouvrir dans YouTube » et le partage de l'app. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.18-beta/QuartHeureMaths-0.1.18.ipa",
+          "size": 17883654,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "19",
           "date": "2026-12-12T14:45:00Z",
@@ -178,11 +187,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.17",
-      "versionDate": "2026-12-12T14:45:00Z",
-      "versionDescription": "Personnalise tout : 14 couleurs d'app (Émeraude, Ambre, Cerise, Prune, Bleu roi…), 13 fonds d'écran dont 7 à motifs dessinés avec la couleur choisie (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles), taille du texte réglable sur toute l'app, et des cartes aux coins arrondis ou nets, avec ou sans ombres. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.17-beta/QuartHeureMaths-0.1.17.ipa",
-      "size": 17863417,
+      "version": "0.1.18",
+      "versionDate": "2026-12-12T15:15:00Z",
+      "versionDescription": "Le fond se compose en deux étapes : choisis le motif (Cahier, Points, Millimétré, Rayures, Formules, Étoiles, Bulles, Dégradé, Uni) puis la couleur en dessous (Neige, Violette, Océan, Rosée, Menthe, Pêche, Lavande, Sable) — les aperçus se redessinent en direct. Ajoute le retour tactile à la réussite, les vidéos vues dans Mon espace, « Ouvrir dans YouTube » et le partage de l'app. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.18-beta/QuartHeureMaths-0.1.18.ipa",
+      "size": 17883654,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
