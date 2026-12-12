@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "18",
+          "date": "2026-12-12T14:10:00Z",
+          "localizedDescription": "Les automatismes et les questions flash arrivent dans l'app : carte « Questions flash du chapitre » avec une série de 5 questions mélangées à chaque fois, bandeau « Mes automatismes » sur chaque niveau avec les colonnes ✅ 🚀 🎯 du site, séries de 5 questions à nombres changeants, cours retrouvé par sa Réf même d'un niveau précédent, et recherche d'automatisme. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.16-beta/QuartHeureMaths-0.1.16.ipa",
+          "size": 17838183,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "17",
           "date": "2026-12-12T13:10:00Z",
@@ -160,11 +169,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.15",
-      "versionDate": "2026-12-12T12:40:00Z",
-      "versionDescription": "La croix du bandeau « Quoi de neuf ? » masque l'annonce, et les compteurs d'exercices sont exactement ceux du site (page de niveau et cartes des notions) : fichiers « Remédiation » et exercices du cours pas à pas exclus, notions « Automatismes » comptées à part. Les notions affichent les paliers du site : 📖 cours pas à pas, 🌱 je démarre, 🏃 je progresse, 🏆 je vais plus loin, 🛠 renforcement. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.15-beta/QuartHeureMaths-0.1.15.ipa",
-      "size": 17704307,
+      "version": "0.1.16",
+      "versionDate": "2026-12-12T14:10:00Z",
+      "versionDescription": "Les automatismes et les questions flash arrivent dans l'app : carte « Questions flash du chapitre » avec une série de 5 questions mélangées à chaque fois, bandeau « Mes automatismes » sur chaque niveau avec les colonnes ✅ 🚀 🎯 du site, séries de 5 questions à nombres changeants, cours retrouvé par sa Réf même d'un niveau précédent, et recherche d'automatisme. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.16-beta/QuartHeureMaths-0.1.16.ipa",
+      "size": 17838183,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
