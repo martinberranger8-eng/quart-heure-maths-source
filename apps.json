@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.26",
+          "buildVersion": "28",
+          "date": "2026-12-12T17:45:00Z",
+          "localizedDescription": "Réglages → Thème : le mode actuel s'affiche sous l'interrupteur d'apparence, bien centré.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.26-beta/QuartHeureMaths-0.1.26.ipa",
+          "size": 18005818,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.25",
           "buildVersion": "27",
           "date": "2026-12-12T16:45:00Z",
@@ -251,11 +260,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.25",
-      "versionDate": "2026-12-12T16:45:00Z",
-      "versionDescription": "Réglages → Thème : nouvel interrupteur d'apparence — le pouce glisse entre clair, automatique et sombre et prend les couleurs du mode choisi (soleil pour clair, indigo pour automatique, nuit étoilée pour sombre). Le mode actuel s'affiche à côté.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.25-beta/QuartHeureMaths-0.1.25.ipa",
-      "size": 18006227,
+      "version": "0.1.26",
+      "versionDate": "2026-12-12T17:45:00Z",
+      "versionDescription": "Réglages → Thème : le mode actuel s'affiche sous l'interrupteur d'apparence, bien centré.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.26-beta/QuartHeureMaths-0.1.26.ipa",
+      "size": 18005818,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
