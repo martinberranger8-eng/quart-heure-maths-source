@@ -24,12 +24,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "0.1.28",
-          "buildVersion": "30",
-          "date": "2026-12-12T20:10:00Z",
-          "localizedDescription": "La flamme des jours d'entraînement d'affilée reste visible en haut à droite de l'app, sur tous les écrans — elle rebondit et s'entoure d'un halo doré quand la série gagne un jour. Le bouton « Partager l'app » a été retiré des réglages.",
-          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.28-beta/QuartHeureMaths-0.1.28.ipa",
-          "size": 18011857,
+          "version": "0.1.29",
+          "buildVersion": "31",
+          "date": "2026-12-12T21:00:00Z",
+          "localizedDescription": "La flamme des jours d'entraînement d'affilée reste visible en haut à droite de l'app — elle rebondit et s'entoure d'un halo doré quand la série gagne un jour. Le bouton « Partager l'app » a été retiré des réglages.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.29-beta/QuartHeureMaths-0.1.29.ipa",
+          "size": 18012134,
           "minOSVersion": "16.0"
         },
         {
@@ -278,11 +278,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.28",
-      "versionDate": "2026-12-12T20:10:00Z",
-      "versionDescription": "La flamme des jours d'entraînement d'affilée reste visible en haut à droite de l'app, sur tous les écrans — elle rebondit et s'entoure d'un halo doré quand la série gagne un jour. Le bouton « Partager l'app » a été retiré des réglages.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.28-beta/QuartHeureMaths-0.1.28.ipa",
-      "size": 18011857,
+      "version": "0.1.29",
+      "versionDate": "2026-12-12T21:00:00Z",
+      "versionDescription": "La flamme des jours d'entraînement d'affilée reste visible en haut à droite de l'app — elle rebondit et s'entoure d'un halo doré quand la série gagne un jour. Le bouton « Partager l'app » a été retiré des réglages.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.29-beta/QuartHeureMaths-0.1.29.ipa",
+      "size": 18012134,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
