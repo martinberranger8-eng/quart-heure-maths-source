@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.27",
+          "buildVersion": "29",
+          "date": "2026-12-12T18:45:00Z",
+          "localizedDescription": "Réglages → Thème : le libellé du mode sous l'interrupteur a été retiré — l'interrupteur montre déjà le mode sélectionné avec son segment illuminé.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.27-beta/QuartHeureMaths-0.1.27.ipa",
+          "size": 18003466,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.26",
           "buildVersion": "28",
           "date": "2026-12-12T17:45:00Z",
@@ -260,11 +269,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.26",
-      "versionDate": "2026-12-12T17:45:00Z",
-      "versionDescription": "Réglages → Thème : le mode actuel s'affiche sous l'interrupteur d'apparence, bien centré.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.26-beta/QuartHeureMaths-0.1.26.ipa",
-      "size": 18005818,
+      "version": "0.1.27",
+      "versionDate": "2026-12-12T18:45:00Z",
+      "versionDescription": "Réglages → Thème : le libellé du mode sous l'interrupteur a été retiré — l'interrupteur montre déjà le mode sélectionné avec son segment illuminé.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.27-beta/QuartHeureMaths-0.1.27.ipa",
+      "size": 18003466,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
