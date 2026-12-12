@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.35",
+          "buildVersion": "37",
+          "date": "2026-12-13T04:00:00Z",
+          "localizedDescription": "Le grand écran de célébration s'affiche désormais à chaque bonne réponse validée : plein écran complet avec cercle à coche, anneaux, étoiles, confettis et « Bravo ! » doré. Touche l'écran pour continuer.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.35-beta/QuartHeureMaths-0.1.35.ipa",
+          "size": 18119303,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.34",
           "buildVersion": "36",
           "date": "2026-12-13T02:30:00Z",
@@ -323,11 +332,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.34",
-      "versionDate": "2026-12-13T02:30:00Z",
-      "versionDescription": "Grand écran de célébration plein écran à chaque réussite : cercle à coche avec anneaux concentriques, étoiles scintillantes, confettis et « Bravo ! » doré — touchez l'écran pour continuer.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.34-beta/QuartHeureMaths-0.1.34.ipa",
-      "size": 18119308,
+      "version": "0.1.35",
+      "versionDate": "2026-12-13T04:00:00Z",
+      "versionDescription": "Le grand écran de célébration s'affiche désormais à chaque bonne réponse validée : plein écran complet avec cercle à coche, anneaux, étoiles, confettis et « Bravo ! » doré. Touche l'écran pour continuer.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.35-beta/QuartHeureMaths-0.1.35.ipa",
+      "size": 18119303,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
