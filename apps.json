@@ -1,6 +1,7 @@
 {
   "name": "Le Quart d’Heure Maths",
   "identifier": "fr.lequartheuremaths.source",
+  "sourceURL": "https://martinberranger8-eng.github.io/quart-heure-maths-source/apps.json",
   "subtitle": "Ressources et exercices de mathématiques",
   "description": "Source officielle de l’application Le Quart d’Heure Maths.",
   "website": "https://lequartheuremaths.fr/",
