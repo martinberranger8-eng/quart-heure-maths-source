@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.36",
+          "buildVersion": "38",
+          "date": "2026-12-13T05:30:00Z",
+          "localizedDescription": "Grand écran de célébration plein écran quand ta série de jours d'affilée augmente d'1 : flamme orange, anneaux, étoiles, confettis et « Série de N jours ! ». Il se referme tout seul ou d'un simple toucher.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.36-beta/QuartHeureMaths-0.1.36.ipa",
+          "size": 18118998,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.35",
           "buildVersion": "37",
           "date": "2026-12-13T04:00:00Z",
@@ -332,11 +341,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.35",
-      "versionDate": "2026-12-13T04:00:00Z",
-      "versionDescription": "Le grand écran de célébration s'affiche désormais à chaque bonne réponse validée : plein écran complet avec cercle à coche, anneaux, étoiles, confettis et « Bravo ! » doré. Touche l'écran pour continuer.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.35-beta/QuartHeureMaths-0.1.35.ipa",
-      "size": 18119303,
+      "version": "0.1.36",
+      "versionDate": "2026-12-13T05:30:00Z",
+      "versionDescription": "Grand écran de célébration plein écran quand ta série de jours d'affilée augmente d'1 : flamme orange, anneaux, étoiles, confettis et « Série de N jours ! ». Il se referme tout seul ou d'un simple toucher.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.36-beta/QuartHeureMaths-0.1.36.ipa",
+      "size": 18118998,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
