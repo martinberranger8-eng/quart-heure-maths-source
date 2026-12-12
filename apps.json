@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.25",
+          "buildVersion": "27",
+          "date": "2026-12-12T16:45:00Z",
+          "localizedDescription": "Réglages → Thème : nouvel interrupteur d'apparence — le pouce glisse entre clair, automatique et sombre et prend les couleurs du mode choisi (soleil pour clair, indigo pour automatique, nuit étoilée pour sombre). Le mode actuel s'affiche à côté.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.25-beta/QuartHeureMaths-0.1.25.ipa",
+          "size": 18006227,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.24",
           "buildVersion": "26",
           "date": "2026-12-12T19:45:00Z",
@@ -242,11 +251,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.24",
-      "versionDate": "2026-12-12T19:45:00Z",
-      "versionDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.24-beta/QuartHeureMaths-0.1.24.ipa",
-      "size": 18001115,
+      "version": "0.1.25",
+      "versionDate": "2026-12-12T16:45:00Z",
+      "versionDescription": "Réglages → Thème : nouvel interrupteur d'apparence — le pouce glisse entre clair, automatique et sombre et prend les couleurs du mode choisi (soleil pour clair, indigo pour automatique, nuit étoilée pour sombre). Le mode actuel s'affiche à côté.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.25-beta/QuartHeureMaths-0.1.25.ipa",
+      "size": 18006227,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
