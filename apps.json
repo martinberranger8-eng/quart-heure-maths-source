@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.37",
+          "buildVersion": "39",
+          "date": "2026-12-13T07:20:00Z",
+          "localizedDescription": "Onglet « Mon espace » plus fluide : les calculs lourds tournent en arrière-plan, une seule fois. Les défis du jour sont désormais ajustables à distance sans nouvelle version de l'app.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.37-beta/QuartHeureMaths-0.1.37.ipa",
+          "size": 18141619,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.36",
           "buildVersion": "38",
           "date": "2026-12-13T05:30:00Z",
@@ -341,11 +350,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.36",
-      "versionDate": "2026-12-13T05:30:00Z",
-      "versionDescription": "Grand écran de célébration plein écran quand ta série de jours d'affilée augmente d'1 : flamme orange, anneaux, étoiles, confettis et « Série de N jours ! ». Il se referme tout seul ou d'un simple toucher.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.36-beta/QuartHeureMaths-0.1.36.ipa",
-      "size": 18118998,
+      "version": "0.1.37",
+      "versionDate": "2026-12-13T07:20:00Z",
+      "versionDescription": "Onglet « Mon espace » plus fluide : les calculs lourds tournent en arrière-plan, une seule fois. Les défis du jour sont désormais ajustables à distance sans nouvelle version de l'app.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.37-beta/QuartHeureMaths-0.1.37.ipa",
+      "size": 18141619,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
