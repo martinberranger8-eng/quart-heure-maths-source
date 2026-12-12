@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.31",
+          "buildVersion": "33",
+          "date": "2026-12-12T22:10:00Z",
+          "localizedDescription": "Le défi du jour quitte l'accueil et s'installe dans chaque page de niveau : un seul exercice compliqué par jour (paliers 3 et C), le même pour tout le monde. La page Réglages ne remonte plus en haut au toucher.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.31-beta/QuartHeureMaths-0.1.31.ipa",
+          "size": 18035636,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.30",
           "buildVersion": "32",
           "date": "2026-12-12T22:00:00Z",
@@ -287,11 +296,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.30",
-      "versionDate": "2026-12-12T22:00:00Z",
-      "versionDescription": "Défi du jour : une notion mystère de 5 exercices, la même pour tous les élèves, depuis l'accueil — avec le compteur de défis réussis dans Mon espace. Et un rappel quotidien optionnel dans Réglages (notification à heure fixe, de 16 h à 20 h).",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.30-beta/QuartHeureMaths-0.1.30.ipa",
-      "size": 18035050,
+      "version": "0.1.31",
+      "versionDate": "2026-12-12T22:10:00Z",
+      "versionDescription": "Le défi du jour quitte l'accueil et s'installe dans chaque page de niveau : un seul exercice compliqué par jour (paliers 3 et C), le même pour tout le monde. La page Réglages ne remonte plus en haut au toucher.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.31-beta/QuartHeureMaths-0.1.31.ipa",
+      "size": 18035636,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
