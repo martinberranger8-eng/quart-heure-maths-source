@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.32",
+          "buildVersion": "34",
+          "date": "2026-12-12T23:30:00Z",
+          "localizedDescription": "Le défi du jour propose désormais des problèmes originaux, écrits pour l'app et plus corsés — un problème par jour et par niveau, le même pour tout le monde, avec indice et solution détaillée.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.32-beta/QuartHeureMaths-0.1.32.ipa",
+          "size": 18087674,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.31",
           "buildVersion": "33",
           "date": "2026-12-12T22:10:00Z",
@@ -296,11 +305,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.31",
-      "versionDate": "2026-12-12T22:10:00Z",
-      "versionDescription": "Le défi du jour quitte l'accueil et s'installe dans chaque page de niveau : un seul exercice compliqué par jour (paliers 3 et C), le même pour tout le monde. La page Réglages ne remonte plus en haut au toucher.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.31-beta/QuartHeureMaths-0.1.31.ipa",
-      "size": 18035636,
+      "version": "0.1.32",
+      "versionDate": "2026-12-12T23:30:00Z",
+      "versionDescription": "Le défi du jour propose désormais des problèmes originaux, écrits pour l'app et plus corsés — un problème par jour et par niveau, le même pour tout le monde, avec indice et solution détaillée.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.32-beta/QuartHeureMaths-0.1.32.ipa",
+      "size": 18087674,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
