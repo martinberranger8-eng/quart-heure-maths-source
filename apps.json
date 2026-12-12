@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.33",
+          "buildVersion": "35",
+          "date": "2026-12-13T00:40:00Z",
+          "localizedDescription": "Un effet à chaque exercice réussi : la flamme en haut à droite émet une gerbe d'étincelles dorées et fait un petit bond, et un toast « Bravo ! » avec coche à ressort apparaît dans les notions.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.33-beta/QuartHeureMaths-0.1.33.ipa",
+          "size": 18109173,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.32",
           "buildVersion": "34",
           "date": "2026-12-12T23:30:00Z",
@@ -305,11 +314,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.32",
-      "versionDate": "2026-12-12T23:30:00Z",
-      "versionDescription": "Le défi du jour propose désormais des problèmes originaux, écrits pour l'app et plus corsés — un problème par jour et par niveau, le même pour tout le monde, avec indice et solution détaillée.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.32-beta/QuartHeureMaths-0.1.32.ipa",
-      "size": 18087674,
+      "version": "0.1.33",
+      "versionDate": "2026-12-13T00:40:00Z",
+      "versionDescription": "Un effet à chaque exercice réussi : la flamme en haut à droite émet une gerbe d'étincelles dorées et fait un petit bond, et un toast « Bravo ! » avec coche à ressort apparaît dans les notions.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.33-beta/QuartHeureMaths-0.1.33.ipa",
+      "size": 18109173,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
