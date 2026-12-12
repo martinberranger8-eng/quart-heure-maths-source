@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.24",
+          "buildVersion": "26",
+          "date": "2026-12-12T19:45:00Z",
+          "localizedDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.24-beta/QuartHeureMaths-0.1.24.ipa",
+          "size": 18001115,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.23",
           "buildVersion": "25",
           "date": "2026-12-12T18:30:00Z",
@@ -232,11 +241,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.23",
-      "versionDate": "2026-12-12T18:30:00Z",
-      "versionDescription": "La carte « Surprend-moi » s'installe dans chaque page de niveau : elle tire une notion au hasard dans ce niveau uniquement. Orthographe corrigée. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.23-beta/QuartHeureMaths-0.1.23.ipa",
-      "size": 17996040,
+      "version": "0.1.24",
+      "versionDate": "2026-12-12T19:45:00Z",
+      "versionDescription": "Nouveau sélecteur de thème « dot matrix » dans Réglages : trois positions — clair, automatique, sombre — dont la position active s'illumine comme une diode. Le mode actuel s'écrit à côté. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.24-beta/QuartHeureMaths-0.1.24.ipa",
+      "size": 18001115,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
