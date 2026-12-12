@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.30",
+          "buildVersion": "32",
+          "date": "2026-12-12T22:00:00Z",
+          "localizedDescription": "Défi du jour : une notion mystère de 5 exercices, la même pour tous les élèves, depuis l'accueil — avec le compteur de défis réussis dans Mon espace. Et un rappel quotidien optionnel dans Réglages (notification à heure fixe, de 16 h à 20 h).",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.30-beta/QuartHeureMaths-0.1.30.ipa",
+          "size": 18035050,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.29",
           "buildVersion": "31",
           "date": "2026-12-12T21:00:00Z",
@@ -278,11 +287,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.29",
-      "versionDate": "2026-12-12T21:00:00Z",
-      "versionDescription": "La flamme des jours d'entraînement d'affilée reste visible en haut à droite de l'app — elle rebondit et s'entoure d'un halo doré quand la série gagne un jour. Le bouton « Partager l'app » a été retiré des réglages.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.29-beta/QuartHeureMaths-0.1.29.ipa",
-      "size": 18012134,
+      "version": "0.1.30",
+      "versionDate": "2026-12-12T22:00:00Z",
+      "versionDescription": "Défi du jour : une notion mystère de 5 exercices, la même pour tous les élèves, depuis l'accueil — avec le compteur de défis réussis dans Mon espace. Et un rappel quotidien optionnel dans Réglages (notification à heure fixe, de 16 h à 20 h).",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.30-beta/QuartHeureMaths-0.1.30.ipa",
+      "size": 18035050,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
