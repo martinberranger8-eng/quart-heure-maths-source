@@ -23,6 +23,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.21",
+          "buildVersion": "23",
+          "date": "2026-12-12T17:05:00Z",
+          "localizedDescription": "Bouton « Surprise-moi » sur l'accueil (une notion au hasard), marathon du chapitre (10 exercices mélangés avec ton score), % de réussite sur chaque niveau, « Mes vidéos vues » dans Mon espace et « Écrire un retour » dans les réglages. Bêta non signée, non testée sur appareil réel.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.21-beta/QuartHeureMaths-0.1.21.ipa",
+          "size": 17947676,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.20",
           "buildVersion": "22",
           "date": "2026-12-12T16:25:00Z",
@@ -205,11 +214,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.20",
-      "versionDate": "2026-12-12T16:25:00Z",
-      "versionDescription": "Mon espace liste les exercices « à revoir » (déjà essayés sans succès) et suit ta série de jours 🔥. En bas de chaque chapitre : boutons précédent/suivant. L'accueil te dit bonjour selon l'heure et se recharge en tirant vers le bas. Bêta non signée, non testée sur appareil réel.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.20-beta/QuartHeureMaths-0.1.20.ipa",
-      "size": 17912936,
+      "version": "0.1.21",
+      "versionDate": "2026-12-12T17:05:00Z",
+      "versionDescription": "Bouton « Surprise-moi » sur l'accueil (une notion au hasard), marathon du chapitre (10 exercices mélangés avec ton score), % de réussite sur chaque niveau, « Mes vidéos vues » dans Mon espace et « Écrire un retour » dans les réglages. Bêta non signée, non testée sur appareil réel.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.21-beta/QuartHeureMaths-0.1.21.ipa",
+      "size": 17947676,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
