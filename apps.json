@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.50",
+          "buildVersion": "51",
+          "date": "2026-12-13T23:20:00Z",
+          "localizedDescription": "Alignement de version avec Android 0.1.50. Aucune nouveauté côté iOS dans cette version.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.50-beta/QuartHeureMaths-0.1.50.ipa",
+          "size": 19119344,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.49",
           "buildVersion": "50",
           "date": "2026-12-13T22:45:00Z",
@@ -350,10 +359,10 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.49",
-      "versionDate": "2026-12-13T22:45:00Z",
-      "versionDescription": "Alignement de version avec Android 0.1.49. Aucune nouveauté côté iOS dans cette version.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.49-beta/QuartHeureMaths-0.1.49.ipa",
+      "version": "0.1.50",
+      "versionDate": "2026-12-13T23:20:00Z",
+      "versionDescription": "Alignement de version avec Android 0.1.50. Aucune nouveauté côté iOS dans cette version.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.50-beta/QuartHeureMaths-0.1.50.ipa",
       "size": 19119344,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
