@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.42",
+          "buildVersion": "44",
+          "date": "2026-12-13T18:00:00Z",
+          "localizedDescription": "Formules mathématiques affichées hors ligne (KaTeX embarqué), et choix du niveau mémorisé dès l'accueil.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.42-beta/QuartHeureMaths-0.1.42.ipa",
+          "size": 19172002,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.41",
           "buildVersion": "43",
           "date": "2026-12-13T16:20:00Z",
@@ -386,11 +395,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.41",
-      "versionDate": "2026-12-13T16:20:00Z",
-      "versionDescription": "Onglet « Mon espace » : tout le calcul tourne désormais en arrière-plan, avec des formes précalculées — plus aucun accroc à l'ouverture de l'onglet.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.41-beta/QuartHeureMaths-0.1.41.ipa",
-      "size": 18195527,
+      "version": "0.1.42",
+      "versionDate": "2026-12-13T18:00:00Z",
+      "versionDescription": "Formules mathématiques affichées hors ligne (KaTeX embarqué), et choix du niveau mémorisé dès l'accueil.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.42-beta/QuartHeureMaths-0.1.42.ipa",
+      "size": 19172002,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
