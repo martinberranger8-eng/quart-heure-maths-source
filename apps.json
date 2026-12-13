@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.45",
+          "buildVersion": "47",
+          "date": "2026-12-13T19:00:00Z",
+          "localizedDescription": "Mon espace simplifié : favoris, compte, progression essentielle (réussis, vidéos, tentatives, jours d'affilé, défis) et semaine. Les longues listes « Par domaine », « À revoir » et « Mes vidéos vues » sont retirées.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.45-beta/QuartHeureMaths-0.1.45.ipa",
+          "size": 19119346,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.42",
           "buildVersion": "44",
           "date": "2026-12-13T18:00:00Z",
@@ -314,11 +323,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.42",
-      "versionDate": "2026-12-13T18:00:00Z",
-      "versionDescription": "Formules mathématiques affichées hors ligne (KaTeX embarqué), et choix du niveau mémorisé dès l'accueil.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.42-beta/QuartHeureMaths-0.1.42.ipa",
-      "size": 19172002,
+      "version": "0.1.45",
+      "versionDate": "2026-12-13T19:00:00Z",
+      "versionDescription": "Mon espace simplifié : favoris, compte, progression essentielle (réussis, vidéos, tentatives, jours d'affilé, défis) et semaine. Les longues listes « Par domaine », « À revoir » et « Mes vidéos vues » sont retirées.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.45-beta/QuartHeureMaths-0.1.45.ipa",
+      "size": 19119346,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
