@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.41",
+          "buildVersion": "43",
+          "date": "2026-12-13T16:20:00Z",
+          "localizedDescription": "Onglet « Mon espace » : tout le calcul tourne désormais en arrière-plan, avec des formes précalculées — plus aucun accroc à l'ouverture de l'onglet.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.41-beta/QuartHeureMaths-0.1.41.ipa",
+          "size": 18195527,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.40",
           "buildVersion": "42",
           "date": "2026-12-13T13:10:00Z",
@@ -377,11 +386,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.40",
-      "versionDate": "2026-12-13T13:10:00Z",
-      "versionDescription": "Partage ton défi réussi, illustrations plus fluides, catalogue mis à jour plus vite, respect des réglages d'accessibilité, vidéos youtube-nocookie lancées seulement sur appui.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.40-beta/QuartHeureMaths-0.1.40.ipa",
-      "size": 18197141,
+      "version": "0.1.41",
+      "versionDate": "2026-12-13T16:20:00Z",
+      "versionDescription": "Onglet « Mon espace » : tout le calcul tourne désormais en arrière-plan, avec des formes précalculées — plus aucun accroc à l'ouverture de l'onglet.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.41-beta/QuartHeureMaths-0.1.41.ipa",
+      "size": 18195527,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
