@@ -24,6 +24,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.1.48",
+          "buildVersion": "49",
+          "date": "2026-12-13T22:10:00Z",
+          "localizedDescription": "Alignement de version avec Android 0.1.48. Aucune nouveauté côté iOS dans cette version.",
+          "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.48-beta/QuartHeureMaths-0.1.48.ipa",
+          "size": 19119348,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.47",
           "buildVersion": "48",
           "date": "2026-12-13T21:30:00Z",
@@ -332,11 +341,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.47",
-      "versionDate": "2026-12-13T21:30:00Z",
-      "versionDescription": "Pages de niveau affinées : Surprend-moi en haut, automatismes seulement sur les niveaux qui en ont (6e → 3e), croix du Quoi de neuf fonctionnelle. Numéros de version alignés avec Android.",
-      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.47-beta/QuartHeureMaths-0.1.47.ipa",
-      "size": 19119349,
+      "version": "0.1.48",
+      "versionDate": "2026-12-13T22:10:00Z",
+      "versionDescription": "Alignement de version avec Android 0.1.48. Aucune nouveauté côté iOS dans cette version.",
+      "downloadURL": "https://github.com/martinberranger8-eng/quart-heure-maths-source/releases/download/ios-0.1.48-beta/QuartHeureMaths-0.1.48.ipa",
+      "size": 19119348,
       "beta": true,
       "website": "https://lequartheuremaths.fr/"
     }
